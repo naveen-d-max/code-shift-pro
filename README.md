@@ -1,20 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🚀 CodeMorph Pro
 
-# Run and deploy your AI Studio app
+AI-Powered Code Translator 
+Write code once. Convert it anywhere.
 
-This contains everything you need to run your app locally.
+📌 Overview
+CodeMorph Pro is a multi-language code conversion tool that allows developers to seamlessly translate code between different programming languages like Python, C, C++, and Java.
 
-View your app in AI Studio: https://ai.studio/apps/60c2c5ae-4575-4133-b85d-20a3bf95958a
+It is designed to improve productivity, reduce repetitive coding, and help developers understand cross-language logic with ease.
 
-## Run Locally
+ ✨ Features
+- 🔹 Convert code between Python, C, C++, and Java
+- 🔹 AI-powered smart translation
+- 🔹 Clean and readable output
+- 🔹 Built-in AI Insights for explanation
+- 🔹 Syntax highlighting code editor
+- 🔹 Fast and responsive UI
+- 🔹 Copy & download converted code
 
-**Prerequisites:**  Node.js
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+ 🖥️ Tech Stack
+
+Frontend
+- HTML, CSS, JavaScript
+- React (optional)
+- Monaco Editor / CodeMirror
+
+ Backend
+- Node.js (Express) / Python (Flask or FastAPI)
+
+ AI Integration
+- AI API (for intelligent code conversion & explanation)
+ 
+-  📂 Project Structure
+- CodeMorph-Pro/
+- │── frontend/
+- │ ├── index.html
+- │ ├── styles.css
+- │ ├── app.js
+- │
+- │── backend/
+- │ ├── server.js / app.py
+- │
+- │── README.md
+
+
+
+ ⚙️ Installation
+
+ 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/your-username/CodeMorph-Pro.git
+cd CodeMorph-Pro
+
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Run the Project
+npm start
